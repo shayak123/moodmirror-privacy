@@ -1,0 +1,2 @@
+# moodmirror-privacy
+MoodMirror
